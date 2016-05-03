@@ -1,5 +1,3 @@
-# Creating Telegram bot
-
 Please check out [the guide at the Telegram official website](https://core.telegram.org/bots#3-how-do-i-create-a-bot) first. Or, if that feels overcomplicated, here's the short guide:
 
 * Start the chat with [@BotFather](telegram.me/Botfather) on Telegram
